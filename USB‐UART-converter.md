@@ -1,5 +1,5 @@
 A program running on Zephyr can use `printf` or `printk` to print stuff, but we need a way to actually see those messages.
-By enabling enabling the kernel option `CONFIG_PRINTK`, we can send the `printk` output to the UART.
+By enabling the kernel option `CONFIG_PRINTK`, we can send the `printk` output to the UART.
 
 Using a CH340G USB-UART board, select the 3.3V option using the jumper in the middle of the board.
 
