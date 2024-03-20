@@ -9,8 +9,8 @@ Connect the pins like so:
 
 | CH340G | Longan Nano |
 |-----|-----|
-| `RXD` | `TX` |
-| `TXD` | `RG` |
+| `RXD` | `TO` |
+| `TXD` | `RO` |
 | `GND` | `GND` |
 
 Then use a serial terminal to read the data, such as `minicom` on Linux or [`Putty`](https://pbxbook.com/voip/sputty.html) on Windows.
