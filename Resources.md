@@ -1,1 +1,1 @@
-.
+- [Scheduling in Zephyr](https://docs.zephyrproject.org/latest/kernel/services/scheduling/index.html)
