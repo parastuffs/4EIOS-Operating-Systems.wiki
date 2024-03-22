@@ -7,6 +7,6 @@
 ## Exercises
 1. [Threads sample code](https://github.com/parastuffs/4EIOS-Operating-Systems/wiki/Threads)
 2. [Add an LED](https://github.com/parastuffs/4EIOS-Operating-Systems/wiki/Create-a-thread-with-the-third-embedded-LED)
-3. [Add GPIO]()
+3. [Add GPIOs](https://github.com/parastuffs/4EIOS-Operating-Systems/wiki/Use-a-GPIO)
 4. [Mutexes]()
 5. [Illustrate the priority inversion problem]()
