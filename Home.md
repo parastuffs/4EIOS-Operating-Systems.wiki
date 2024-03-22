@@ -9,5 +9,5 @@
 2. [Add an LED](https://github.com/parastuffs/4EIOS-Operating-Systems/wiki/Create-a-thread-with-the-third-embedded-LED)
 3. [Add GPIOs](https://github.com/parastuffs/4EIOS-Operating-Systems/wiki/Use-a-GPIO)
 4. [Time management](https://github.com/parastuffs/4EIOS-Operating-Systems/wiki/Time-keeping)
-5. [Mutexes]()
+5. [Mutexes](https://github.com/parastuffs/4EIOS-Operating-Systems/wiki/Mutexes)
 6. [Illustrate the priority inversion problem]()
