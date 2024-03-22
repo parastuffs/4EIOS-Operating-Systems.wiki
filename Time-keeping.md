@@ -10,4 +10,4 @@ Check again the period of your threads using the logic analyser.
 
 ---
 
-Note: An even better way to handle thread periodicity would be using **timers**, but that's for another time.
+Note: An even better way to handle thread periodicity would be using [**timers**](https://docs.zephyrproject.org/latest/kernel/services/timing/timers.html), but that's for another time.
