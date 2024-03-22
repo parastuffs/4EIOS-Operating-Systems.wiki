@@ -1,1 +1,2 @@
 - [Scheduling in Zephyr](https://docs.zephyrproject.org/latest/kernel/services/scheduling/index.html)
+- [Device tree in Zephyr](https://docs.zephyrproject.org/latest/build/dts/howtos.html)
