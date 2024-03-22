@@ -6,6 +6,6 @@
 
 ## Exercises
 1. [Threads sample code](https://github.com/parastuffs/4EIOS-Operating-Systems/wiki/Threads)
-2. [Add an LED]()
+2. [Add an LED](https://github.com/parastuffs/4EIOS-Operating-Systems/wiki/Create-a-thread-with-the-third-embedded-LED)
 3. [Add GPIO]()
 4. [Mutexes]()
