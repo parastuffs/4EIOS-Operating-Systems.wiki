@@ -33,7 +33,7 @@ The [Longan Nano](https://wiki.sipeed.com/hardware/en/longan/Nano/Longan_nano.ht
 
 ![Longan-nano_PINOUT](https://github.com/parastuffs/4EIOS-Operating-Systems/assets/2773644/69adf3b3-d96b-4edb-a963-8a132be8cf0c)
 
-To flash the board with the program you built earlier, connect the USB-C cable, and follow this procedure:
+To flash the board with the program you built earlier, connect the USB-C cable, and follow this procedure to put it in DFU mode:
 1. Press and hold the `BOOT0` button.
 2. Press and release the `RESET` button.
 3. Release the `BOOT0` button.
