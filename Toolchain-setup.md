@@ -45,4 +45,20 @@ west flash --runner dfu-util
 ```
 It should show you the erasure and then flashing progress.
 
-On **Windows**, you might need to install an extra driver to be able to flash your board. Refer to [this guide by Sipeeed](https://longan.sipeed.com/en/get_started/blink.html#install-drivers-using-zadig).
+Press the reset button and voilà, you should see the red LED blink.
+
+
+## Windows procedure
+By default, Windows does not have the required driver to flash the board using DFU.
+
+1. Download [this DFU driver archive](https://claco.ecam.be/#/workspace/4eios40/resources/gd32-mcu-dfu-tool-v3-8-1-5784-1) (alternative link [here](https://mega.nz/folder/A8g1Hb4J#WcuoqvbpasKlVB8-YEpWPA/file/NhhkCYpA)).
+2. Extract the archive and navigate to the folder `GD32_MCU_Dfu_Tool_V3.8.1.5784_1/GD32 MCU Dfu Drivers_v1.0.1.2316/x64`. 
+3. Launch the executable `GD32 MCU Dfu Drivers.exe` as an administrator and install the driver.
+4. Download [USB Driver Tool](https://visualgdb.com/UsbDriverTool/) and launch it.
+5. Set your board in DFU mode, it should appear in the USB Driver Tool window as `GD32 Device in DFU Mode` with vendor ID `28E9` and Device ID `0189`. Right click that element and select `Install Libusb - WinUSB`.
+You only need to do this once in order for Windows to now recognise this device correctly and have the appropriate driver installed.
+6. Download the [DFU static binary](https://claco.ecam.be/#/workspace/4eios40/resources/dfu-util-static-win32) (alternative link [here](https://mega.nz/folder/A8g1Hb4J#WcuoqvbpasKlVB8-YEpWPA/file/VtoWyCwD)).
+7. Extract the archive and add the resulting folder to your `PATH`.
+
+You should now be able to run the command `west flash --runner dfu-util` to flash your board.
+You might get an error message stating an error 74, but as long as you see before `File downloaded successfully`, we don't care.
