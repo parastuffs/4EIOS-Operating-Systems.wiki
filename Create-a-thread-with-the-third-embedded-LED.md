@@ -29,9 +29,9 @@ Like most modern Linux operating systems, Zephyr defines its hardware using a [*
 There are three main files that are of interest to us.
 1. `/zephyr/build/zephyr/zephyr.dts`
 Compiled DTS that will actually be used by Zephyr. It contains everything, but it requires the project to be built. In order to build this file, we need the next two that lie in Zephyr source tree.
-2. `zephyr/dts/riscv/gigadevice/gd32vf103.dtsi`
+2. `zephyr/dts/riscv/gigadevice/gd32vf103.dtsi` (on Windows: `zephyr/dts/riscv/gd/gd32vf103.dtsi`)
 It defines most of the devices available in the SoC: timers, UART, SPI, GPIOs, ADCs, ...
-3. `zephyr/boards/riscv/longan_nano/longan_nano-common.dtsi`
+3. `zephyr/boards/riscv/longan_nano/longan_nano-common.dtsi` (on Windows: `zephyr\boards\sipeed\longan_nano\longan_nano-common.dtsi`)
 It defines some of the default devices and **aliases**.
 Take a closer look at that part of the file.
 You should see the following line:
