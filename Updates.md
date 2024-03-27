@@ -1,0 +1,1 @@
+- We can directly watch pins `C13`, `A1` and `A2` on the logic analyser to see the LED toggle.
