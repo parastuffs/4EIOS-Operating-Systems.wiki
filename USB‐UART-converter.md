@@ -16,6 +16,9 @@ Connect the pins like so:
 Then use a serial terminal to read the data, such as `minicom` on Linux or [`Putty`](https://pbxbook.com/voip/sputty.html) on Windows.
 The default baudrate is `115200`.
 
+Example on Linux:
+`sudo picocom /dev/ttyUSB0`
+
 ## Serial communication on MacOS
 Find where your device is located:
 ```sh
