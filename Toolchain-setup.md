@@ -1,5 +1,9 @@
 Zephyr comes with a handy tool called `West` that does most of the heavy lifting for you.
-The official documentation has [a guide](https://docs.zephyrproject.org/latest/develop/getting_started/index.html) to help you install everything you need on your computer. 
+The official documentation has [a guide](https://docs.zephyrproject.org/latest/develop/getting_started/index.html) to help you install everything you need on your computer.
+
+> [!CAUTION]
+> Do not use WSL. If on Windows, follow the Windows tab in the [guide](https://docs.zephyrproject.org/latest/develop/getting_started/index.html).
+
 Follow it thoroughly, but here are the main steps:
 
 1. [Install general dependencies](https://docs.zephyrproject.org/latest/develop/getting_started/index.html#install-dependencies). I had to install `python-pyelftools` as well on my computer.
