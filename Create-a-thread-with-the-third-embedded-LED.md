@@ -27,7 +27,7 @@ The `led0` keyword is defined in another file entirely.
 Like most modern Linux operating systems, Zephyr defines its hardware using a [**device tree**](https://www.devicetree.org/), which uses configuration files passed at boot time, rather than hardcoding details.
 
 There are three main files that are of interest to us.
-1. `zephyr/dts/riscv/gigadevice/gd32vf103.dtsi` (on Windows: `zephyr/dts/riscv/gd/gd32vf103.dtsi`)
+1. `zephyr/dts/riscv/gd/gd32vf103.dtsi`
 It defines most of the devices available in the SoC: timers, UART, SPI, GPIOs, ADCs, ...
 
 2. `zephyr/boards/riscv/longan_nano/longan_nano-common.dtsi` (on Windows: `zephyr\boards\sipeed\longan_nano\longan_nano-common.dtsi`)
@@ -43,7 +43,7 @@ led0 = &led_red;
 ```
 
 The left part is the alias we used in the code, the right part is a reference to another part of the DTS.
-Tracking it down, we find these lines:
+Tracking it down, we find these lines (in `zephyr/boards/sipeed/longan_nano/longan_nano-common.dtsi`):
 ```
 led_red: led_red {
   gpios = <&gpioc 13 GPIO_ACTIVE_LOW>;
